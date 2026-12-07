@@ -35,12 +35,15 @@
 ## 三、界面
 
 <p align="center">
-  <img src="docs/screenshots/gobang.png" height="340" alt="五子棋">
-  <img src="docs/screenshots/2048.png" height="340" alt="2048">
+  <img src="docs/screenshots/gobang.png" alt="五子棋" width="52%">
+  <br>
+  <sub>Gobang · Canvas 五子棋（人机对战）</sub>
 </p>
 
 <p align="center">
-  <sub>五子棋（人机对战） · 2048（方向键操作）</sub>
+  <img src="docs/screenshots/2048.png" alt="2048" width="90%">
+  <br>
+  <sub>2048 · 方向键操作</sub>
 </p>
 
 ## 四、玩法与实现
