@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="docs/screenshots/banner.png" alt="Web Games" width="100%">
+﻿<p align="center">
+  <img src="docs/screenshots/webgames-banner.png" alt="Web Games" width="100%">
 </p>
 
 <h1 align="center">Web Games</h1>
