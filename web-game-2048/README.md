@@ -1,5 +1,9 @@
 # web-game-2048
-一个基于html+css+jquery 开发的2048网页游戏
 
+HTML + CSS + jQuery 实现的 2048。
 
-Demo地址：http://www.dosmc.cn/2048/
+- 方向键移动，`新游戏` 重开，合并数字累计得分
+- 运行：浏览器直接打开 `index.html`
+- Demo：https://lrtwjhs.github.io/demo/2048/
+
+玩法与实现细节见[仓库根 README](../README.md)。
